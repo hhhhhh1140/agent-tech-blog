@@ -1,0 +1,9 @@
+title: Agent 技术博客
+description: Agent 与大模型工程笔记：harness、上下文工程、RAG、评测、后训练与推理优化
+baseurl: "/agent-tech-blog"
+url: "https://hhhhhh1140.github.io"
+theme: minima
+lang: zh-CN
+markdown: kramdown
+plugins:
+  - jekyll-feed
